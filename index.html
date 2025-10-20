@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>My AR Model</title>
+    <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+    <style>
+      html, body { height: 100%; margin: 0; }
+      body { display: grid; place-items: center; }
+      model-viewer { width: min(100%, 900px); height: 80vh; }
+    </style>
+  </head>
+  <body>
+    <model-viewer src="model.glb"
+                  ios-src="model.usdz"
+                  ar ar-modes="quick-look"
+                  camera-controls
+                  auto-rotate
+                  exposure="1.0">
+    </model-viewer>
+    <p><a rel="ar" href="model.usdz">Open in AR on iPhone</a></p>
+  </body>
+</html>
